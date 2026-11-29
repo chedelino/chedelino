@@ -22,11 +22,11 @@
 
 ---
 
-## 💫 About Me
+## About Me
 
 I build **open data solutions** that empower communities and close the digital gap, combining technical skills with a mission: using data as a force for communities.
 
-## 🔭 What I Do
+## What I Do
 
 | | Focus | What it means |
 |---|---|---|
@@ -36,7 +36,7 @@ I build **open data solutions** that empower communities and close the digital g
 
 📍 Based in France, between **Paris** and **Orléans**.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**<br>
 <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
@@ -73,7 +73,7 @@ I build **open data solutions** that empower communities and close the digital g
 **Tools**<br>
 <img src="https://img.shields.io/badge/Jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=chedelino&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
@@ -84,7 +84,7 @@ I build **open data solutions** that empower communities and close the digital g
   <img src="https://streak-stats.demolab.com/?user=chedelino&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-## 📈 Contribution Activity
+## Contribution Activity
 
 <p align="center">
   <picture>
@@ -93,7 +93,7 @@ I build **open data solutions** that empower communities and close the digital g
   </picture>
 </p>
 
-## ✍️ Random Dev Quote
+## Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
