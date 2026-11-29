@@ -87,7 +87,10 @@ I build **open data solutions** that empower communities and close the digital g
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chedelino&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chedelino/chedelino/output/github-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/chedelino/chedelino/output/github-snake.svg" />
+  </picture>
 </p>
 
 ## ✍️ Random Dev Quote
